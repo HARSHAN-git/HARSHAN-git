@@ -1,100 +1,123 @@
 # Hi 👋 I'm Harshan R
 
-🎓 CSE Student | 🤖 ML Enthusiast 
-Passionate about building AI-powered applications.
+🎓 Final-Year Computer Science Engineering Student | ☕ Java Backend Developer
+
+Passionate about building scalable backend applications, solving complex problems, and integrating AI into real-world software solutions.
 
 ---
 
 ## 🚀 About Me
 
-* 🧠 Interested in Machine Learning & Data Science
-* 🔭 Currently working on AI-powered Chrome Extensions
-* 🌱 Learning Deep Learning & NLP
-* ⚡ Love solving LeetCode problems
-* 🎯 Goal: Become ML Engineer
+- 💻 Focused on Java Backend Development and Spring Boot.
+- 🧠 Strong foundation in Data Structures & Algorithms.
+- 🔭 Building REST APIs and AI-powered backend applications.
+- 🌱 Currently exploring Spring AI, LLMs, and Agentic AI.
+- ⚡ Enjoy solving problems on LeetCode and strengthening my problem-solving skills.
+- 🎯 Goal: Become a skilled Backend Software Engineer.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 👨‍💻 Languages
+### 👨‍💻 Programming Languages
+- Java
+- Python
+- JavaScript
+- C++
 
-* Python
-* Java
-* JavaScript
-* C++
+### ⚙️ Backend Development
+- Java
+- Spring Boot
+- Spring AI
+- REST APIs
+- JDBC
+- Hibernate / JPA
 
-### 🤖 Machine Learning
+### 🗄️ Databases
+- MySQL
+- SQL
 
-* Scikit-learn
-* Pandas
-* NumPy
-* Matplotlib
-* OpenCV
-* Transformers (CLIP)
+### 🤖 AI & Machine Learning
+- LangChain
+- LangGraph
+- Scikit-learn
+- Pandas
+- NumPy
+- OpenCV
+- NLP
+- RAG
 
-### 🌐 Web & Tools
-
-* Flask
-* Chrome Extensions
-* Git & GitHub
-* VS Code
+### 🌐 Web Technologies & Tools
+- HTML
+- CSS
+- JavaScript
+- Flask
+- Git & GitHub
+- Maven
+- VS Code
 
 ---
 
 ## 🚀 Featured Projects
 
+### 🛒 AI-Powered Shopping Assistant
+
+An AI-powered shopping assistant built using Spring Boot and Spring AI that interacts with users, understands product requirements, and retrieves relevant product information through backend tools.
+
+**Tech Stack:**
+- Java
+- Spring Boot
+- Spring AI
+- MySQL
+- Groq API
+- JavaScript
+
 ### 🎵 Tags & Songs Suggester
 
-Chrome extension that analyzes uploaded images and suggests tags + songs using CLIP + Spotify.
+A Chrome extension that analyzes uploaded images using CLIP and generates relevant tags and song recommendations through Spotify integration.
 
-Tech:
-
-* Flask
-* CLIP model
-* Spotify API
-* Chrome Extension
-
----
+**Tech Stack:**
+- Python
+- Flask
+- CLIP
+- Spotify API
+- JavaScript
+- Chrome Extensions
 
 ### 🤟 Indian Sign Language Detection
 
-An AI-based system that recognizes Indian Sign Language hand gestures and converts them into meaningful text in real time.
+An AI-based system that recognizes Indian Sign Language hand gestures and converts them into meaningful text in real time using computer vision and machine learning.
 
-Tech Used
-
-Python
-OpenCV
-MediaPipe
-Scikit-learn / TensorFlow
-NumPy
-
-Features
-
-Real-time hand sign detection
-Multiple gesture classification
-Webcam-based prediction
-Lightweight ML model
-User-friendly interface
-
----
+**Tech Stack:**
+- Python
+- OpenCV
+- MediaPipe
+- Scikit-learn / TensorFlow
+- NumPy
 
 ### 🧠 Sentiment Analysis Model
 
-ML model to classify text sentiment.
+A machine learning model that classifies text sentiment using TF-IDF feature extraction and Logistic Regression.
 
-Tech:
+**Tech Stack:**
+- Python
+- Scikit-learn
+- TF-IDF
+- Logistic Regression
 
-* Scikit-learn
-* TF-IDF
-* Logistic Regression
+---
+
+## 📊 GitHub Stats
+
+<!-- Add GitHub statistics here -->
 
 ---
 
 ## 📫 Connect With Me
 
-* GitHub: https://github.com/HARSHAN-git
-* LinkedIn: https://www.linkedin.com/in/harshan-r-119459290/
+- GitHub: [HARSHAN-git](https://github.com/HARSHAN-git)
+- LinkedIn: [Harshan R](https://www.linkedin.com/in/harshan-r-119459290/)
 
 ---
 
+⭐ Always learning, building, and improving one commit at a time.
