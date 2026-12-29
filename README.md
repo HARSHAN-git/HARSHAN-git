@@ -23,7 +23,6 @@ Passionate about building scalable backend applications, solving complex problem
 - Java
 - Python
 - JavaScript
-- C++
 
 ### ⚙️ Backend Development
 - Java
@@ -51,7 +50,7 @@ Passionate about building scalable backend applications, solving complex problem
 - HTML
 - CSS
 - JavaScript
-- Flask
+- Spring FrameWork
 - Git & GitHub
 - Maven
 - VS Code
@@ -72,40 +71,6 @@ An AI-powered shopping assistant built using Spring Boot and Spring AI that inte
 - Groq API
 - JavaScript
 
-### 🎵 Tags & Songs Suggester
-
-A Chrome extension that analyzes uploaded images using CLIP and generates relevant tags and song recommendations through Spotify integration.
-
-**Tech Stack:**
-- Python
-- Flask
-- CLIP
-- Spotify API
-- JavaScript
-- Chrome Extensions
-
-### 🤟 Indian Sign Language Detection
-
-An AI-based system that recognizes Indian Sign Language hand gestures and converts them into meaningful text in real time using computer vision and machine learning.
-
-**Tech Stack:**
-- Python
-- OpenCV
-- MediaPipe
-- Scikit-learn / TensorFlow
-- NumPy
-
-### 🧠 Sentiment Analysis Model
-
-A machine learning model that classifies text sentiment using TF-IDF feature extraction and Logistic Regression.
-
-**Tech Stack:**
-- Python
-- Scikit-learn
-- TF-IDF
-- Logistic Regression
-
----
 
 ## 📊 GitHub Stats
 
